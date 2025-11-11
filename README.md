@@ -2,6 +2,12 @@
 
 A local Retrieval-Augmented Generation stack built with LangChain and HuggingFace, wrapped in a FastAPI backend and shipped with a Claude-inspired React + Tailwind UI. The pipeline ingests PDFs from `rag_project/RAG_pipeline/data/`, indexes them with FAISS, and serves grounded answers alongside an optional Tavily-powered live web mode.
 
+
+
+https://github.com/user-attachments/assets/7ef67ca5-7689-4e3e-a25b-aa6f69ca7795
+
+
+
 ## System Architecture
 
 ```
