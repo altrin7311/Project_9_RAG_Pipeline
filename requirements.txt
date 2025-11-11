@@ -1,0 +1,10 @@
+langchain==0.3.27
+langchain-core==0.3.79
+langchain-community==0.3.27
+langchain-text-splitters==0.3.11
+langsmith>=0.3.45,<1.0.0
+langchain-huggingface==0.3.1
+fastapi==0.115.4
+uvicorn[standard]==0.32.0
+pypdf==4.3.1
+requests==2.32.3
