@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'SF Pro Display', 'Inter', 'Segoe UI', -apple-system, system-ui,
+    BlinkMacSystemFont, sans-serif;
+  color: #0f172a;
+  background-color: #f5f6fb;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #e6ebf5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5f5 transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #cbd5f5;
+  border-radius: 999px;
+}
+
+.dark .scrollbar-thin {
+  scrollbar-color: #475569 transparent;
+}
+
+.dark .scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #475569;
+}
+
+@keyframes chatDotPulse {
+  0% {
+    transform: translateY(0);
+    opacity: 0.2;
+  }
+  40% {
+    transform: translateY(-2px);
+    opacity: 1;
+  }
+  80%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.2;
+  }
+}
+
+.loading-dot {
+  animation: chatDotPulse 1.2s ease-in-out infinite;
+}
+
+.react-toggle {
+  touch-action: pan-x;
+}
+
+.react-toggle-track {
+  background-color: rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.react-toggle--checked .react-toggle-track {
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+.react-toggle-thumb {
+  box-shadow: none;
+  border: none;
+}
+
+.react-toggle--checked .react-toggle-thumb {
+  left: 27px;
+}
+
+.toggle-icon {
+  height: 12px;
+  width: 12px;
+  margin-top: 2px;
+}
